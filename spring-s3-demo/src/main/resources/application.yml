@@ -1,0 +1,13 @@
+spring:
+  cloud:
+    aws:
+      region:
+        static: ${REGION}
+      credentials:
+        access-key: ${ACCESS_KEY}
+        secret-key: ${SECRET_KEY}
+  config:
+    import: file:.env[.properties]
+aws:
+  s3:
+    bucket-name: ${MY_BUCKET}

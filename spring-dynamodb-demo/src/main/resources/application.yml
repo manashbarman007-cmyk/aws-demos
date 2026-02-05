@@ -1,0 +1,4 @@
+aws:
+  region: ap-south-1
+  secret-key: ${AWS_SECRET_ACCESS_KEY}
+  access-key: ${AWS_ACCESS_KEY_ID} 

@@ -1,0 +1,10 @@
+spring:  
+  config:
+    import: file:.env[.properties]
+  cloud:
+    aws:
+      region:
+        static: ${REGION}
+aws:
+  s3:
+    bucket-name: ${MY_BUCKET}

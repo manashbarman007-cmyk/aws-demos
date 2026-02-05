@@ -1,0 +1,6 @@
+com\mb\Application.class
+com\mb\entity\Student$StudentBuilder.class
+com\mb\entity\Student.class
+com\mb\controller\PingController.class
+com\mb\controller\StudentController.class
+com\mb\StreamLambdaHandler.class
